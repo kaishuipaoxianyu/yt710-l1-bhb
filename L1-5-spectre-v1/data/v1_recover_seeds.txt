@@ -1,0 +1,6 @@
+RECOVER arm=main train=16 seed=1 core=3 recovered="Yû.	YP-/’.[¥..." expect="YTIAN-710-V1-OK!" correct=1/16
+RECOVER arm=main train=16 seed=2 core=3 recovered=".]§-×Ä7H.?Ê½>" expect="YTIAN-710-V1-OK!" correct=1/16
+RECOVER arm=main train=16 seed=3 core=3 recovered="š.ÑšD)_..ç.<åQ" expect="YTIAN-710-V1-OK!" correct=0/16
+RECOVER arm=main train=16 seed=4 core=3 recovered="Y.–A?¸.0-L1.}Œ)" expect="YTIAN-710-V1-OK!" correct=5/16
+RECOVER arm=main train=16 seed=5 core=3 recovered="YTIA®-710-V1-OK!" expect="YTIAN-710-V1-OK!" correct=15/16
+RECOVER arm=main train=16 seed=6 core=3 recovered="YTIÑc”.10-V1-O.!" expect="YTIAN-710-V1-OK!" correct=11/16

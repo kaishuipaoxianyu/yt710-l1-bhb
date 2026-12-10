@@ -1,0 +1,12 @@
+=== sysfs spec_store_bypass ===
+Mitigation: Speculative Store Bypass disabled via prctl
+=== prctl / mrs probe (DEFAULT) ===
+[ssbs] before prctl=0x3 bit12=1 | set_res=0 after prctl=0x3 bit12=1
+[ruler] cached=2.0 flushed=9.0 THR=5 OK
+=== prctl / mrs probe (SSBS0_MIT) ===
+[ssbs] before prctl=0x3 bit12=1 | set_res=0 after prctl=0x5 bit12=0
+[ruler] cached=2.0 flushed=9.0 THR=5 OK
+=== uname ===
+Linux lab-g8y 7.0.0-42-generic #42-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 15 08:19:15 UTC 2026 aarch64 GNU/Linux
+=== df ===
+/dev/nvme0n1p2   40G   17G   21G  46% /

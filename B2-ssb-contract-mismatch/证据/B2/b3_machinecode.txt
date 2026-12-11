@@ -1,0 +1,4 @@
+libc.so.6                csdb=0 sb=0 bti=1260 ssbs=0
+libcrypto.so.3           csdb=0 sb=0 bti=1798 ssbs=0
+libssl.so.3              csdb=0 sb=0 bti=1098 ssbs=0
+libsystemd.so.0          csdb=0 sb=0 bti=403 ssbs=0

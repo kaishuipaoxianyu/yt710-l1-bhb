@@ -1,0 +1,3 @@
+EB1,arm=0,seccomp=0,fd=0,en=-1,s_forced=0,msr=-1,s_after=0,s_final=0,nv=0,status="thread force mitigated",recovered=0/16,stale_hits=0,newval_00_hits=8000,bytes="................"
+EB1,arm=1,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=34,status="thread force mitigated",recovered=16/16,stale_hits=5032,newval_00_hits=2968,bytes="Z3q.Mf)|5bHo$S;h"
+EB1,arm=2,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=2,status="thread force mitigated",recovered=0/16,stale_hits=0,newval_00_hits=800,bytes="................"

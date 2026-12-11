@@ -1,0 +1,18 @@
+EB1,arm=0,seccomp=0,fd=0,en=-1,s_forced=0,msr=-1,s_after=0,s_final=0,nv=0,status="thread force mitigated
+",recovered=0/16,bytes="................"
+EB1,arm=0,seccomp=0,fd=0,en=-1,s_forced=0,msr=-1,s_after=0,s_final=0,nv=0,status="thread force mitigated
+",recovered=0/16,bytes="................"
+EB1,arm=0,seccomp=0,fd=0,en=-1,s_forced=0,msr=-1,s_after=0,s_final=0,nv=0,status="thread force mitigated
+",recovered=0/16,bytes="................"
+EB1,arm=1,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=34,status="thread force mitigated
+",recovered=6/16,bytes="A.C.E..H......OP"
+EB1,arm=1,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=35,status="thread force mitigated
+",recovered=8/16,bytes="AB....GH.J..M.OP"
+EB1,arm=1,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=35,status="thread force mitigated
+",recovered=11/16,bytes="ABCDE..H.JK.M.OP"
+EB1,arm=2,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=35,status="thread force mitigated
+",recovered=0/16,bytes="................"
+EB1,arm=2,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=34,status="thread force mitigated
+",recovered=0/16,bytes="................"
+EB1,arm=2,seccomp=0,fd=0,en=-1,s_forced=0,msr=0,s_after=1,s_final=1,nv=34,status="thread force mitigated
+",recovered=0/16,bytes="................"

@@ -1,0 +1,6 @@
+pair=15,active=1392440,idle=1339105,ratio=1.0398
+pair=16,active=1400658,idle=1366471,ratio=1.0250
+pair=17,active=1400403,idle=1382120,ratio=1.0132
+pair=18,active=1397748,idle=1363404,ratio=1.0252
+pair=19,active=1394907,idle=1370121,ratio=1.0181
+M3,pairs=20,median_ratio=1.0162,ge1.25x=0/20,verdict=PHASE0-WEAK

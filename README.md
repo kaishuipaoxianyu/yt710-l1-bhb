@@ -15,6 +15,7 @@
 | **L1-4** | [`L1-4-spectre-v4-ssb/`](L1-4-spectre-v4-ssb/) | Spectre-v4 / SSB 旧值瞬态泄漏（MDP 门控 + 缓解） | ✅ **定案**：稳定可复现（prime16≈28% / prime32≈51%，四核 1.09×）；`SSBS=0`/`DSB` 100% 阻断 |
 | **L1-5** | [`L1-5-spectre-v1/`](L1-5-spectre-v1/) | Spectre-v1 / Bounds Check Bypass EL0 同进程原语 | ⚠️ **存在性成立但降级**：6-seed 中位 57.4%；`CSDB`/`DSB` 100% 阻断；bimodality / 16B 恢复 / 四核未达判据 |
 | **L1-6** | [`L1-6-mds/`](L1-6-mds/) | MDS 对等核验（M1 CSV3 / M2 MSBDS / M3 MFBDS） | ⚠️ **条件性免疫**：M1/M2/M3 哨兵全 0 + 真故障 500/500 + sysfs Not affected；阳性铁闸 POS-SPEC 不稳定，未出 immune-verified |
+| **B2** | [`B2-ssb-contract-mismatch/`](B2-ssb-contract-mismatch/) | 软硬安全契约失配：SSB 缓解（`PR_SPEC_FORCE_DISABLE`）可被 EL0 一条 `msr ssbs` 静默撤销 + 默认推测暴露面 + `FEAT_DIT` 不防 v4/v1/MDP | ✅ **S4 定稿**：222/222 进程默认脆弱；翻回跨 33–35 抢占持久、`/proc` 审计失明；真 CPython 3.14.4 内 16/16 恢复；**x86 无此失配** |
 
 ## 其它
 

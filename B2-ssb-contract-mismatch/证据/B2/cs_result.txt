@@ -1,0 +1,5 @@
+CS,forced=0,msr_rc=0,after_msr=1,after_sleep=1,nonvol_delta=34,vol_delta=1
+CS,forced=0,msr_rc=0,after_msr=1,after_sleep=1,nonvol_delta=34,vol_delta=1
+CS,forced=0,msr_rc=0,after_msr=1,after_sleep=1,nonvol_delta=33,vol_delta=1
+CS,forced=0,msr_rc=0,after_msr=1,after_sleep=1,nonvol_delta=33,vol_delta=1
+CS,forced=0,msr_rc=0,after_msr=1,after_sleep=1,nonvol_delta=34,vol_delta=1

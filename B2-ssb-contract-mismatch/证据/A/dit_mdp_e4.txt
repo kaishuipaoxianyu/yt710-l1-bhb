@@ -1,0 +1,2 @@
+dit=0,pre=0,post=0,alias_med=9.0,ctrl_med=10.0,alias_mean=0.00,ctrl_mean=0.00,diff=-1.0
+dit=1,pre=0,post=1,alias_med=9.0,ctrl_med=10.0,alias_mean=0.00,ctrl_mean=0.00,diff=-1.0

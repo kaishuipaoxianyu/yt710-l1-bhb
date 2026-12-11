@@ -1,0 +1,16 @@
+=== binaries / shared objects carrying GNU property BTI ===
+python3: bti_props=0
+dockerd: bti_props=0
+containerd: bti_props=0
+runc: bti_props=0
+=== scan site-packages / modules for no-BTI .so (sample) ===
+0 /usr/lib/python3/dist-packages/bcrypt/_bcrypt.cpython-314-aarch64-linux-gnu.so
+0 /usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_rust.abi3-aarch64-linux-gnu.so
+0 /usr/lib/python3/dist-packages/perf.cpython-314-aarch64-linux-gnu.so
+0 /usr/lib/python3/dist-packages/rpds/rpds.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/_cffi_backend.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/_dbus_bindings.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/apt_inst.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/apt_pkg.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/markupsafe/_speedups.cpython-314-aarch64-linux-gnu.so
+1 /usr/lib/python3/dist-packages/netifaces.cpython-314-aarch64-linux-gnu.so

@@ -1,0 +1,38 @@
+=== vulnerabilities (all classes) ===
+gather_data_sampling         Not affected
+ghostwrite                   Not affected
+indirect_target_selection    Not affected
+itlb_multihit                Not affected
+l1tf                         Not affected
+mds                          Not affected
+meltdown                     Not affected
+mmio_stale_data              Not affected
+old_microcode                Not affected
+reg_file_data_sampling       Not affected
+retbleed                     Not affected
+spec_rstack_overflow         Not affected
+spec_store_bypass            Mitigation: Speculative Store Bypass disabled via prctl
+spectre_v1                   Mitigation: __user pointer sanitization
+spectre_v2                   Mitigation: CSV2, BHB
+srbds                        Not affected
+tsa                          Not affected
+tsx_async_abort              Not affected
+vmscape                      Not affected
+=== cmdline / kernel ===
+Linux lab-g8y 7.0.0-42-generic #42-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 15 08:19:15 UTC 2026 aarch64 GNU/Linux
+BOOT_IMAGE=/boot/vmlinuz-7.0.0-42-generic root=PARTUUID=c409eaf5-f7cb-4081-b22f-d16f5b84739e ro console=tty0 console=ttyAMA0,115200n8 net.ifnames=0 noibrs nvme_core.io_timeout=4294967295 nvme_core.admin_timeout=4294967295 biosdevname=0 crashkernel=0M-2G:0M,2G-4G:256M,4G-64G:384M,64G-512G:512M,512G-:1G crash_kexec_post_notifiers=1 iommu.passthrough=1 iommu.strict=0 default_hugepagesz=1G hugepagesz=1G hugepages=1
+=== default prctl/SSBS of a fresh process ===
+Mitigation: Speculative Store Bypass disabled via prctl
+=== systemd units sample ===
+  UNIT                         LOAD   ACTIVE SUB     DESCRIPTION
+  aliyun.service               loaded active running Aliyun Assist
+  chrony.service               loaded active running chrony, an NTP client/server
+  cloudmonitor.service         loaded active running cloudmonitor-agent
+  containerd.service           loaded active running containerd container runtime
+  cron.service                 loaded active running Regular background program processing daemon
+  dbus.service                 loaded active running D-Bus System Message Bus
+  docker.service               loaded active running Docker Application Container Engine
+  getty@tty1.service           loaded active running Getty on tty1
+  hbrclient.service            loaded active running Alibaba Cloud Backup Service
+  hbrclientupdater.service     loaded active running Alibaba Cloud Backup Update Service
+  ModemManager.service         loaded active running Modem Manager

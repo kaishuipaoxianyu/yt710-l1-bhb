@@ -1,0 +1,63 @@
+=== mrs/msr dit sites (function-context) ===
+<OSSL_CMP_CTX_setup_CRM@@OPENSSL_3.0.0>: |   151c4c:	94008f15 	bl	1758a0 <OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0>
+<OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0>: | 00000000001758a0 <OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0>:
+<OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0>: |   1758bc:	b4000220 	cbz	x0, 175900 <OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0+0x60>
+<OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0>: |   1758cc:	b4000320 	cbz	x0, 175930 <OSSL_CRMF_MSG_set0_validity@@OPENSSL_3.0.0+0x90>
+<OCSP_check_validity@@OPENSSL_3.0.0>: | 0000000000279e04 <OCSP_check_validity@@OPENSSL_3.0.0>:
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279e54:	35000620 	cbnz	w0, 279f18 <OCSP_check_validity@@OPENSSL_3.0.0+0x114>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279e8c:	b40001f3 	cbz	x19, 279ec8 <OCSP_check_validity@@OPENSSL_3.0.0+0xc4>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279e98:	340007e0 	cbz	w0, 279f94 <OCSP_check_validity@@OPENSSL_3.0.0+0x190>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279eb4:	37f80cc0 	tbnz	w0, #31, 27a04c <OCSP_check_validity@@OPENSSL_3.0.0+0x248>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279ec4:	37f808a0 	tbnz	w0, #31, 279fd8 <OCSP_check_validity@@OPENSSL_3.0.0+0x1d4>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279ee0:	54000d21 	b.ne	27a084 <OCSP_check_validity@@OPENSSL_3.0.0+0x280>  // b.any
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279f38:	540006cc 	b.gt	27a010 <OCSP_check_validity@@OPENSSL_3.0.0+0x20c>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279f3c:	b7fffa97 	tbnz	x23, #63, 279e8c <OCSP_check_validity@@OPENSSL_3.0.0+0x88>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279f58:	36fff9a0 	tbz	w0, #31, 279e8c <OCSP_check_validity@@OPENSSL_3.0.0+0x88>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279f90:	17ffffbf 	b	279e8c <OCSP_check_validity@@OPENSSL_3.0.0+0x88>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   279fd4:	36fff7a0 	tbz	w0, #31, 279ec8 <OCSP_check_validity@@OPENSSL_3.0.0+0xc4>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   27a00c:	17ffffaf 	b	279ec8 <OCSP_check_validity@@OPENSSL_3.0.0+0xc4>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   27a044:	b7fff257 	tbnz	x23, #63, 279e8c <OCSP_check_validity@@OPENSSL_3.0.0+0x88>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   27a048:	17ffffbe 	b	279f40 <OCSP_check_validity@@OPENSSL_3.0.0+0x13c>
+<OCSP_check_validity@@OPENSSL_3.0.0>: |   27a080:	17ffffd2 	b	279fc8 <OCSP_check_validity@@OPENSSL_3.0.0+0x1c4>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: | 0000000000284780 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>:
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   2847b8:	b4000ad3 	cbz	x19, 284910 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x190>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   2847dc:	b40009e0 	cbz	x0, 284918 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x198>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   2847e4:	b40000e0 	cbz	x0, 284800 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x80>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   284804:	b4000662 	cbz	x2, 2848d0 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x150>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   28480c:	b4000620 	cbz	x0, 2848d0 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x150>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   284888:	540004e1 	b.ne	284924 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x1a4>  // b.any
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   284914:	17ffffd7 	b	284870 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0xf0>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   28491c:	b5fff620 	cbnz	x0, 2847e0 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x60>
+<PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>: |   284920:	17ffffb8 	b	284800 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0+0x80>
+<PEM_write_bio_PrivateKey_ex@@OPENSSL_3.0.0>: |   284b30:	17ffff14 	b	284780 <PEM_write_bio_PrivateKey_traditional@@OPENSSL_3.0.0>
+=== CRYPTO_memcmp ===
+
+/usr/lib/aarch64-linux-gnu/libcrypto.so.3:     file format elf64-littleaarch64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .text:
+
+0000000000238cf0 <CRYPTO_memcmp@@OPENSSL_3.0.0>:
+  238cf0:	d503245f 	bti	c
+  238cf4:	4a030063 	eor	w3, w3, w3
+  238cf8:	b4000282 	cbz	x2, 238d48 <CRYPTO_memcmp@@OPENSSL_3.0.0+0x58>
+  238cfc:	f100405f 	cmp	x2, #0x10
+  238d00:	54000181 	b.ne	238d30 <CRYPTO_memcmp@@OPENSSL_3.0.0+0x40>  // b.any
+  238d04:	a9402408 	ldp	x8, x9, [x0]
+  238d08:	a9402c2a 	ldp	x10, x11, [x1]
+  238d0c:	ca0a0108 	eor	x8, x8, x10
+  238d10:	ca0b0129 	eor	x9, x9, x11
+  238d14:	aa090108 	orr	x8, x8, x9
+  238d18:	d2800020 	mov	x0, #0x1                   	// #1
+  238d1c:	f100011f 	cmp	x8, #0x0
+  238d20:	9a8003e0 	csel	x0, xzr, x0, eq	// eq = none
+  238d24:	d65f03c0 	ret
+  238d28:	d503201f 	nop
+  238d2c:	d503201f 	nop
+  238d30:	38401404 	ldrb	w4, [x0], #1
+  238d34:	38401425 	ldrb	w5, [x1], #1
+  238d38:	4a050084 	eor	w4, w4, w5
